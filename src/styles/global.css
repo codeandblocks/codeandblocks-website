@@ -316,3 +316,14 @@ details p { margin-top: 1rem; color: var(--color-muted); line-height: 1.7; font-
   .plugin-card { flex-direction: column; gap: 1rem; }
   .pricing-grid { grid-template-columns: 1fr; }
 }
+
+/* ===== 2026-12 redesign ===== */
+.card:hover { border-color: #F59E0B !important; }
+@media (max-width: 760px) {
+  .shots figure { zoom: .55 !important; }
+  .hero-vis { zoom: .7; }
+  .thumb { zoom: .75; }
+  .swipe { display: flex !important; flex-wrap: nowrap !important; overflow-x: auto; scroll-snap-type: x mandatory; margin-right: -24px; padding: 0 24px 8px 0; scrollbar-width: none; }
+  .swipe > * { flex: 0 0 82% !important; scroll-snap-align: start; }
+  .swipe-hint { display: block !important; }
+}

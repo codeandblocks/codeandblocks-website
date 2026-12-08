@@ -1,134 +1,151 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import CardsFormate from '../components/screens/CardsFormate.astro';
+import LinkInBioFeed from '../components/screens/LinkInBioFeed.astro';
+import LinkInBioListe from '../components/screens/LinkInBioListe.astro';
+import TermineListe from '../components/screens/TermineListe.astro';
 ---
+<Layout title="Code & Blocks — WordPress plugins from Breitenfurt" description="Link in Bio, Events and Social Cards: WordPress plugins by Marijan Kelava, a vibe-dev from Breitenfurt near Vienna. Free on request." lang="en" canonical="/">
+<div style="font-family: Inter, system-ui, sans-serif; color: #E4E7F0; background: #0F1117; min-height: 100vh">
 
-<Layout
-  title="Code & Blocks — Digital Products by Marijan Kelava"
-  description="I design and build digital products — web apps, tools, and WordPress plugins. Based in Austria."
-  canonical="/"
-  lang="en"
-  altHref="/de/"
->
+<header style="border-bottom: 1px solid #2A2D3A">
+<div style="max-width: 1180px; margin: 0 auto; padding: 18px 32px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center">
+<a href="/" style="font-weight: 800; font-size: 19px; color: #fff; text-decoration: none">Code &amp; <span style="color: #F59E0B">Blocks</span></a>
+<nav style="display: flex; flex-wrap: wrap; gap: 24px; align-items: center; font-size: 15px; font-weight: 500">
+<a href="#plugins" style="color: #8B92A8; text-decoration: none">Plugins</a>
+<a href="#about" style="color: #8B92A8; text-decoration: none">About</a>
+<a href="#contact" style="color: #8B92A8; text-decoration: none">Contact</a>
+</nav>
+</div>
+</header>
 
-  <!-- Hero -->
-  <section class="hero">
-    <div class="container">
-      <span class="badge">Indie Developer · Vienna, Austria</span>
-      <h1>I build things<br/>for the <em>web.</em></h1>
-      <p>
-        Apps, tools, WordPress plugins — I design and build focused digital products
-        that solve real problems. Clean code, good UX, no unnecessary complexity.
-      </p>
-      <div class="hero-actions">
-        <a href="#projects" class="btn btn--primary btn--lg">See my work</a>
-        <a href="#about" class="btn btn--outline btn--lg">About me</a>
-      </div>
-    </div>
-  </section>
+<section id="top" style="max-width: 1180px; margin: 0 auto; padding: 72px 24px 96px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
+<div style="flex: 1 1 460px; min-width: 0">
+<p style="margin: 0 0 22px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #F59E0B">vibe-dev · Breitenfurt bei Wien</p>
+<h1 style="margin: 0; font-size: clamp(38px, 8vw, 60px); line-height: 1.05; font-weight: 800; letter-spacing: -0.03em; color: #fff">WordPress plugins,<br>made in <span style="color: #F59E0B">Breitenfurt.</span></h1>
+<p style="margin: 28px 0 0; max-width: 520px; font-size: 19px; line-height: 1.6; color: #A3AAC0">I’m Marijan. When a site I look after needs something that doesn’t exist yet, I build it. Three of those got good enough to share.</p>
+<div style="margin-top: 36px; display: flex; flex-wrap: wrap; gap: 14px">
+<a href="#plugins" style="display: inline-block; padding: 14px 26px; background: #F59E0B; color: #0F1117; border-radius: 8px; font-weight: 700; text-decoration: none">See the plugins</a>
+<a href="#contact" style="display: inline-block; padding: 14px 26px; border: 1px solid #2A2D3A; color: #E4E7F0; border-radius: 8px; font-weight: 600; text-decoration: none">Say hi</a>
+</div>
+</div>
+<div class="hero-vis" aria-hidden="true" style="flex: 0 1 520px; min-width: 0; height: 440px; position: relative">
+<div style="position: absolute; left: 0; top: 40px; zoom: 0.72; transform: rotate(-3deg)"><CardsFormate /></div>
+<div style="position: absolute; right: 10px; top: 0; zoom: 0.68; transform: rotate(4deg); box-shadow: 0 30px 60px rgba(0,0,0,0.55); border-radius: 22px"><LinkInBioFeed /></div>
+</div>
+</section>
 
-  <!-- Projects -->
-  <section class="section" id="projects">
-    <div class="container">
-      <div class="section-heading">
-        <span class="badge">Projects</span>
-        <h2>What I've built</h2>
-        <p>Each project solves a specific problem — nothing more, nothing less.</p>
-      </div>
+<section id="plugins" style="border-top: 1px solid #2A2D3A">
+<div style="max-width: 1180px; margin: 0 auto; padding: 72px 24px">
+<div style="display: flex; flex-wrap: wrap; gap: 12px 40px; justify-content: space-between; align-items: flex-end; margin-bottom: 40px">
+<h2 style="margin: 0; font-size: clamp(28px, 6vw, 40px); line-height: 1.1; font-weight: 800; letter-spacing: -0.02em; color: #fff">Three plugins.<br>All running on unserbreitenfurt.at.</h2>
+<p style="margin: 0; max-width: 360px; font-size: 16px; line-height: 1.6; color: #8B92A8">Free on request. A coffee is welcome, never required.</p>
+</div>
 
-      <div style="max-width:780px;margin:0 auto;display:flex;flex-direction:column;gap:1.25rem;">
-        <a href="/affiliateblocks" class="plugin-card">
-          <div class="plugin-card-icon">🛍️</div>
-          <div>
-            <h3>Affiliate Blocks for Amazon</h3>
-            <p>
-              Beautiful, conversion-optimized product boxes for Amazon affiliates —
-              directly in the Gutenberg Editor. No shortcode, no page builder needed.
-            </p>
-            <div class="plugin-card-tags">
-              <span class="tag">WordPress Plugin</span>
-              <span class="tag">Gutenberg</span>
-              <span class="tag">Amazon Affiliate</span>
-              <span class="tag">Free to start</span>
-            </div>
-          </div>
-        </a>
+<p class="swipe-hint" style="display: none; margin: -20px 0 16px; font-size: 13px; color: #8B92A8">Swipe for more →</p>
+<div class="swipe" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px">
+<a href="/link-in-bio/" class="card" style="display: flex; flex-direction: column; background: #1A1D27; border: 1px solid #2A2D3A; border-radius: 16px; overflow: hidden; text-decoration: none; color: inherit">
+<div aria-hidden="true" style="height: 220px; background: #F3EDE4; overflow: hidden; display: flex; justify-content: center; padding-top: 22px; box-sizing: border-box">
+<div class="thumb" style="zoom: 0.62"><LinkInBioListe /></div>
+</div>
+<div style="padding: 22px 24px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8B92A8">01 · v1.4</span>
+<span style="font-size: 22px; font-weight: 700; color: #fff">Link in Bio</span>
+<span style="font-size: 15px; line-height: 1.55; color: #A3AAC0">Your own link page instead of Linktree. Stories, news feed, pins, upcoming events.</span>
+<span style="margin-top: auto; padding-top: 8px; font-size: 15px; font-weight: 600; color: #F59E0B">Details →</span>
+</div>
+</a>
 
-        <!-- Placeholder for future projects -->
-        <div class="plugin-card" style="opacity:.45;cursor:default;pointer-events:none;">
-          <div class="plugin-card-icon">🔧</div>
-          <div>
-            <h3>More coming soon</h3>
-            <p>
-              New tools and projects are in the works. Follow along or
-              <a href="/contact" style="pointer-events:all;opacity:1;">get in touch</a> if you have an idea.
-            </p>
-            <div class="plugin-card-tags">
-              <span class="tag">In progress</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+<a href="/events/" class="card" style="display: flex; flex-direction: column; background: #1A1D27; border: 1px solid #2A2D3A; border-radius: 16px; overflow: hidden; text-decoration: none; color: inherit">
+<div aria-hidden="true" style="height: 220px; background: #E9EEF3; overflow: hidden; padding: 22px 0 0 22px; box-sizing: border-box">
+<div class="thumb" style="zoom: 0.6"><TermineListe /></div>
+</div>
+<div style="padding: 22px 24px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8B92A8">02 · v3.0</span>
+<span style="font-size: 22px; font-weight: 700; color: #fff">Events</span>
+<span style="font-size: 15px; line-height: 1.55; color: #A3AAC0">A calendar people fill themselves: submissions, recurring dates, programmes, registrations.</span>
+<span style="margin-top: auto; padding-top: 8px; font-size: 15px; font-weight: 600; color: #F59E0B">Details →</span>
+</div>
+</a>
 
-  <!-- About -->
-  <section class="section" id="about" style="border-top:1px solid var(--color-border);">
-    <div class="container">
-      <div class="about-grid">
-        <div class="about-text">
-          <h2>Hi, I'm Marijan.</h2>
-          <p>
-            I'm an indie developer based in Vienna, Austria. I build digital products —
-            mainly web tools and WordPress plugins — that I'd actually want to use myself.
-          </p>
-          <p>
-            My focus is on clean code, good UX, and shipping things that work.
-            If you have a project idea, need a custom solution, or just want to say hi —
-            feel free to reach out.
-          </p>
-          <a href="/contact" class="btn btn--outline" style="margin-top:.5rem;">
-            Get in touch
-          </a>
-        </div>
-        <div style="background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-lg);padding:2rem;display:flex;flex-direction:column;gap:1.25rem;">
-          <div style="display:flex;align-items:center;gap:1rem;">
-            <span style="font-size:2rem;">🇦🇹</span>
-            <div>
-              <div style="color:var(--color-white);font-weight:600;">Austria-based</div>
-              <div style="color:var(--color-muted);font-size:.875rem;">Vienna, Austria</div>
-            </div>
-          </div>
-          <div style="display:flex;align-items:center;gap:1rem;">
-            <span style="font-size:2rem;">⚡</span>
-            <div>
-              <div style="color:var(--color-white);font-weight:600;">Fast responses</div>
-              <div style="color:var(--color-muted);font-size:.875rem;">Typically within 24–48h</div>
-            </div>
-          </div>
-          <div style="display:flex;align-items:center;gap:1rem;">
-            <span style="font-size:2rem;">🛠️</span>
-            <div>
-              <div style="color:var(--color-white);font-weight:600;">Actively building</div>
-              <div style="color:var(--color-muted);font-size:.875rem;">Regular updates & new projects</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+<a href="/social-cards/" class="card" style="display: flex; flex-direction: column; background: #1A1D27; border: 1px solid #2A2D3A; border-radius: 16px; overflow: hidden; text-decoration: none; color: inherit">
+<div aria-hidden="true" style="height: 220px; background: #E7E6E1; overflow: hidden; padding: 22px 0 0 22px; box-sizing: border-box">
+<div class="thumb" style="zoom: 0.6"><CardsFormate /></div>
+</div>
+<div style="padding: 22px 24px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8B92A8">03 · v5.5</span>
+<span style="font-size: 22px; font-weight: 700; color: #fff">Social Cards</span>
+<span style="font-size: 15px; line-height: 1.55; color: #A3AAC0">Images for every post and format, in designs you build yourself.</span>
+<span style="margin-top: auto; padding-top: 8px; font-size: 15px; font-weight: 600; color: #F59E0B">Details →</span>
+</div>
+</a>
+</div>
+</div>
+</section>
 
-  <!-- CTA -->
-  <section class="section--sm">
-    <div class="container">
-      <div class="cta-banner">
-        <h2>Got a project in mind?</h2>
-        <p>Whether it's a custom tool, a WordPress plugin, or something else entirely — let's talk.</p>
-        <div class="hero-actions">
-          <a href="/contact" class="btn btn--primary btn--lg">Get in touch</a>
-          <a href="#projects" class="btn btn--outline btn--lg">See my work</a>
-        </div>
-      </div>
-    </div>
-  </section>
+<section style="border-top: 1px solid #2A2D3A">
+<div style="max-width: 1180px; margin: 0 auto; padding: 72px 24px">
+<h2 style="margin: 0 0 12px; font-size: clamp(28px, 6vw, 40px); font-weight: 800; letter-spacing: -0.02em; color: #fff">Better together.</h2>
+<p style="margin: 0 0 36px; max-width: 620px; font-size: 18px; line-height: 1.6; color: #A3AAC0">Each plugin works on its own. Put them on the same site and they start talking to each other.</p>
+<p class="swipe-hint" style="display: none; margin: -20px 0 16px; font-size: 13px; color: #8B92A8">Swipe for more →</p>
+<div class="swipe" style="display: flex; flex-wrap: wrap; gap: 18px">
+<a href="/events/" style="flex: 1 1 300px; min-width: 0; display: block; padding: 26px; border: 1px solid #F59E0B; border-radius: 16px; text-decoration: none; color: inherit">
+<span style="display: block; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #F59E0B">Events → Link in Bio</span>
+<span style="display: block; margin-top: 10px; font-size: 16px; line-height: 1.6; color: #E4E7F0">Your next dates show up on the link page as their own block, grouped by day.</span>
+</a>
+<a href="/social-cards/" style="flex: 1 1 300px; min-width: 0; display: block; padding: 26px; border: 1px solid #F59E0B; border-radius: 16px; text-decoration: none; color: inherit">
+<span style="display: block; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #F59E0B">Social Cards → Link in Bio</span>
+<span style="display: block; margin-top: 10px; font-size: 16px; line-height: 1.6; color: #E4E7F0">Stories use finished Social Cards designs, and the link page gets a designed share image.</span>
+</a>
+<a href="/link-in-bio/" style="flex: 1 1 300px; min-width: 0; display: block; padding: 26px; border: 1px solid #F59E0B; border-radius: 16px; text-decoration: none; color: inherit">
+<span style="display: block; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #F59E0B">One photo, one crop</span>
+<span style="display: block; margin-top: 10px; font-size: 16px; line-height: 1.6; color: #E4E7F0">Set the focus point once. Link in Bio and Social Cards share the story image, the crop and the template.</span>
+</a>
+</div>
+</div>
+</section>
 
+<section id="about" style="border-top: 1px solid #2A2D3A">
+<div style="max-width: 1180px; margin: 0 auto; padding: 72px 24px; display: flex; flex-wrap: wrap; gap: 48px 72px; align-items: flex-start">
+<div style="flex: 1 1 480px; min-width: 0; max-width: 600px">
+<h2 style="margin: 0 0 22px; font-size: 34px; font-weight: 800; letter-spacing: -0.02em; color: #fff">Hi, I’m Marijan.</h2>
+<p style="margin: 0 0 18px; font-size: 18px; line-height: 1.65">Vibe-dev from Breitenfurt, just outside Vienna. I know what a site needs, and I write the code together with AI. Quick to build, and it runs on a real site before it ever shows up here.</p>
+<p style="margin: 0 0 18px; font-size: 17px; line-height: 1.65; color: #A3AAC0">None of these plugins was planned as a product. A calendar was missing, social images took too long, the link in the Instagram bio went to somebody else’s server. So I fixed that.</p>
+<p style="margin: 0; font-size: 17px; line-height: 1.65; color: #A3AAC0">Got something on your own site that bugs you? Tell me. Sometimes it becomes the next plugin.</p>
+</div>
+<div style="flex: 0 1 380px; min-width: 0; background: #1A1D27; border: 1px solid #2A2D3A; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 22px">
+<div style="display: flex; gap: 14px; align-items: flex-start">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="1.8" aria-hidden="true" style="flex: none; margin-top: 2px"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+<div><div style="font-weight: 600; color: #fff">Breitenfurt bei Wien</div><div style="font-size: 14px; color: #8B92A8">Wienerwald, Austria</div></div>
+</div>
+<div style="display: flex; gap: 14px; align-items: flex-start">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="1.8" aria-hidden="true" style="flex: none; margin-top: 2px"><path d="M4 5h16v11H8l-4 4z"/></svg>
+<div><div style="font-weight: 600; color: #fff">Replies within two days</div><div style="font-size: 14px; color: #8B92A8">Usually faster</div></div>
+</div>
+<div style="display: flex; gap: 14px; align-items: flex-start">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="1.8" aria-hidden="true" style="flex: none; margin-top: 2px"><path d="M5 10h12v5a5 5 0 0 1-5 5h-2a5 5 0 0 1-5-5z"/><path d="M17 11h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M9 3v4M13 3v4"/></svg>
+<div><div style="font-weight: 600; color: #fff">Plugins on request</div><div style="font-size: 14px; color: #8B92A8">€29 coffee if you like, no pressure</div></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="contact" style="background: #F59E0B; color: #0F1117">
+<div style="max-width: 1180px; margin: 0 auto; padding: 72px 32px; display: flex; flex-wrap: wrap; gap: 28px 56px; align-items: center; justify-content: space-between">
+<div>
+<h2 style="margin: 0; font-size: clamp(28px, 6vw, 40px); font-weight: 800; letter-spacing: -0.02em">Want one of them?</h2>
+<p style="margin: 10px 0 0; font-size: 18px; line-height: 1.5">Write me which plugin and what your site runs on. Or use the <a href="/contact/" style="color: #0F1117; text-decoration: underline">contact form</a>.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 14px">
+<a href="mailto:marijan@codeandblocks.xyz" style="display: inline-block; padding: 14px 26px; background: #0F1117; color: #fff; border-radius: 8px; font-weight: 700; text-decoration: none">marijan@codeandblocks.xyz</a>
+<a href="https://buymeacoffee.com/codeandblocks" style="display: inline-block; padding: 14px 26px; border: 2px solid #0F1117; color: #0F1117; border-radius: 8px; font-weight: 700; text-decoration: none">Buy me a coffee</a>
+</div>
+</div>
+</section>
+
+<footer style="max-width: 1180px; margin: 0 auto; padding: 32px; display: flex; flex-wrap: wrap; gap: 12px 24px; justify-content: space-between; font-size: 14px; color: #8B92A8">
+<span>© 2026 Marijan Kelava · Breitenfurt</span>
+<span style="display: flex; gap: 20px"><a href="/contact/" style="color: #8B92A8">Contact form</a><a href="/impressum/" style="color: #8B92A8">Legal notice</a><a href="/datenschutz/" style="color: #8B92A8">Privacy</a></span>
+</footer>
+</div>
 </Layout>

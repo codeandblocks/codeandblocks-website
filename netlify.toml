@@ -2,6 +2,22 @@
   command   = "npm run build"
   publish   = "dist"
 
+# Old pages from the previous site
+[[redirects]]
+  from   = "/de/*"
+  to     = "/"
+  status = 301
+
+[[redirects]]
+  from   = "/affiliateblocks"
+  to     = "/"
+  status = 301
+
+[[redirects]]
+  from   = "/terms"
+  to     = "/"
+  status = 301
+
 [[redirects]]
   from   = "/*"
   to     = "/index.html"

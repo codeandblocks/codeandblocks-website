@@ -1,47 +1,62 @@
 ---
 import Layout from '../layouts/Layout.astro';
----
 
-<Layout title="Datenschutz — Code & Blocks" canonical="/datenschutz">
-  <section class="section">
-    <div class="container" style="max-width:720px;">
-      <h1 style="color:var(--color-white);font-size:2rem;margin-bottom:2rem;">Datenschutzerklärung</h1>
-      <div style="display:flex;flex-direction:column;gap:1.5rem;color:var(--color-muted);line-height:1.8;">
-        <div>
-          <h2 style="color:var(--color-white);font-size:1.2rem;margin-bottom:.5rem;">Verantwortlicher</h2>
-          <p>Marijan Kelava · <a href="mailto:marijan@codeandblocks.xyz">marijan@codeandblocks.xyz</a></p>
-        </div>
-        <div>
-          <h2 style="color:var(--color-white);font-size:1.2rem;margin-bottom:.5rem;">Hosting</h2>
-          <p>
-            Diese Website wird über Netlify gehostet (Netlify, Inc., 44 Montgomery Street, Suite 300, San Francisco, CA 94104, USA).
-            Beim Aufruf der Website werden von Netlify automatisch Server-Logfiles gespeichert (IP-Adresse, Browser, Datum/Uhrzeit).
-            Weitere Informationen: <a href="https://www.netlify.com/privacy/" target="_blank" rel="noopener">netlify.com/privacy</a>
-          </p>
-        </div>
-        <div>
-          <h2 style="color:var(--color-white);font-size:1.2rem;margin-bottom:.5rem;">Externe Links & Fonts</h2>
-          <p>
-            Diese Seite nutzt Google Fonts (fonts.googleapis.com). Dabei wird deine IP-Adresse an Google übertragen.
-            Weitere Informationen: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>
-          </p>
-        </div>
-        <div>
-          <h2 style="color:var(--color-white);font-size:1.2rem;margin-bottom:.5rem;">Keine Cookies / kein Tracking</h2>
-          <p>
-            Diese Website setzt keine eigenen Cookies und verwendet kein Analytics-Tracking.
-          </p>
-        </div>
-        <div>
-          <h2 style="color:var(--color-white);font-size:1.2rem;margin-bottom:.5rem;">Kontakt</h2>
-          <p>
-            Bei Datenschutzfragen wende dich an: <a href="mailto:marijan@codeandblocks.xyz">marijan@codeandblocks.xyz</a>
-          </p>
-        </div>
-        <p style="font-size:.85rem;">
-          <em>Stand: März 2026 · Diese Datenschutzerklärung sollte vor dem Go-live von einem Rechtsanwalt geprüft werden.</em>
-        </p>
-      </div>
-    </div>
-  </section>
+---
+<Layout title="Datenschutz — Code & Blocks" description="Datenschutzerklärung von codeandblocks.xyz." lang="de" canonical="/datenschutz/">
+<div style="font-family: Inter, system-ui, sans-serif; color: #E4E7F0; background: #0F1117; min-height: 100vh">
+<header style="max-width: 1240px; margin: 0 auto; padding: 28px 32px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: baseline; border-bottom: 1px solid #2A2D3A">
+<a href="/" style="font-weight: 800; font-size: 19px; color: #fff; text-decoration: none">Code &amp; <span style="color: #F59E0B">Blocks</span></a>
+<nav style="display: flex; gap: 28px; font-size: 15px">
+<a href="/#plugins" style="color: #E4E7F0">Plugins</a>
+<a href="/contact/" style="color: #E4E7F0">Contact</a>
+</nav>
+</header>
+
+<main style="max-width: 1240px; margin: 0 auto; padding: 72px 32px 96px">
+<p style="margin: 0 0 14px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #8B92A8">Stand: Dezember 2026</p>
+<h1 style="margin: 0 0 40px; font-size: clamp(34px, 7vw, 48px); line-height: 1.1; font-weight: 800; letter-spacing: -0.03em; color: #fff">Datenschutz</h1>
+
+<div style="max-width: 720px; font-size: 16px; line-height: 1.7; color: #A3AAC0">
+
+<h2 style="margin: 0 0 10px; font-size: 20px; color: #fff; font-weight: 700">1. Verantwortlich</h2>
+<p style="margin: 0">Marijan Kelava, Code &amp; Blocks, Königsbühelstraße 44/33, 2384 Breitenfurt bei Wien. E-Mail: <a href="mailto:marijan@codeandblocks.xyz">marijan@codeandblocks.xyz</a>. Mehr im <a href="/impressum/">Impressum</a>.</p>
+
+<h2 style="margin: 40px 0 10px; font-size: 20px; color: #fff; font-weight: 700">2. Kurz gesagt</h2>
+<p style="margin: 0">Diese Website ist eine statische Seite. Es gibt keine Benutzerkonten, keine eigenen Cookies und kein Tracking. Daten fallen an, wenn die Seite ausgeliefert wird und wenn du mir schreibst. Mehr nicht.</p>
+
+<h2 style="margin: 40px 0 10px; font-size: 20px; color: #fff; font-weight: 700">3. Hosting und Server-Logfiles</h2>
+<p style="margin: 0 0 12px">Die Seite liegt bei Netlify (Netlify, Inc., 101 2nd Street, San Francisco, CA 94105, USA). Bei jedem Aufruf speichert Netlify technische Daten in Logfiles: IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, Referrer sowie Browser und Betriebssystem.</p>
+<p style="margin: 0 0 12px">Ohne diese Daten lässt sich die Seite weder ausliefern noch absichern. Rechtsgrundlage ist mein berechtigtes Interesse an einem sicheren Betrieb (Art. 6 Abs. 1 lit. f DSGVO). Netlify verarbeitet die Daten als Auftragsverarbeiter und hebt sie nur so lange auf, wie es dafür nötig ist.</p>
+<p style="margin: 0">Dabei können Daten in die USA gehen. Netlify ist unter dem EU-US Data Privacy Framework zertifiziert (Angemessenheitsbeschluss, Art. 45 DSGVO) und nutzt zusätzlich die Standardvertragsklauseln der EU-Kommission. Details: <a href="https://www.netlify.com/privacy/">netlify.com/privacy</a></p>
+
+<h2 style="margin: 40px 0 10px; font-size: 20px; color: #fff; font-weight: 700">4. Kontaktformular, E-Mail und Plugin-Anfragen</h2>
+<p style="margin: 0 0 12px">Was du ins Kontaktformular schreibst (Name, E-Mail-Adresse, Betreff, Nachricht), geht über den Dienst Netlify Forms an mich und wird dort gespeichert. Für die Übermittlung in die USA gilt Punkt 3. Ein unsichtbares Zusatzfeld fängt Spam ab und erfasst nichts weiter. Schreibst du direkt per E-Mail, verarbeite ich deine Adresse und deine Nachricht.</p>
+<p style="margin: 0 0 12px">Fragst du ein Plugin an, schicke ich es dir per E-Mail an die Adresse, die du mir gegeben hast.</p>
+<p style="margin: 0">Ich nutze diese Daten nur, um dir zu antworten und das Plugin zu schicken. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (deine Anfrage), sonst mein berechtigtes Interesse an der Beantwortung (lit. f). Ich lösche die Daten, wenn die Sache erledigt ist und keine gesetzliche Aufbewahrungspflicht besteht.</p>
+
+<h2 style="margin: 40px 0 10px; font-size: 20px; color: #fff; font-weight: 700">5. Schriften</h2>
+<p style="margin: 0">Die Schriften liegen auf diesem Server. Beim Laden der Seite gehen keine Daten an Google oder andere Schriftanbieter.</p>
+
+<h2 style="margin: 40px 0 10px; font-size: 20px; color: #fff; font-weight: 700">6. Buy Me a Coffee und andere Links</h2>
+<p style="margin: 0 0 12px">Die Seite verlinkt auf Buy Me a Coffee. Beim bloßen Aufruf dieser Seite fließen keine Daten dorthin. Erst wenn du den Link anklickst und spendest, gelten die Datenschutzbestimmungen von Buy Me a Coffee.</p>
+<p style="margin: 0">Über eine Spende informiert mich Buy Me a Coffee und gibt mir dabei die Angaben weiter, die du dort machst. Ich nutze sie nur, um mich zu bedanken und die Spende einer Plugin-Anfrage zuzuordnen.</p>
+
+<h2 style="margin: 40px 0 10px; font-size: 20px; color: #fff; font-weight: 700">7. Cookies und Tracking</h2>
+<p style="margin: 0">Keine eigenen Cookies. Keine Analyse-, Tracking- oder Werbedienste.</p>
+
+<h2 style="margin: 40px 0 10px; font-size: 20px; color: #fff; font-weight: 700">8. Deine Rechte</h2>
+<p style="margin: 0 0 12px">Du kannst Auskunft über deine Daten verlangen (Art. 15 DSGVO), ihre Berichtigung (Art. 16), Löschung (Art. 17) oder Einschränkung (Art. 18), sie in einem gängigen Format bekommen (Art. 20) und Verarbeitungen widersprechen, die auf berechtigtem Interesse beruhen (Art. 21). Eine E-Mail an <a href="mailto:marijan@codeandblocks.xyz">marijan@codeandblocks.xyz</a> reicht.</p>
+<p style="margin: 0">Glaubst du, dass ich mit deinen Daten gegen das Datenschutzrecht verstoße, kannst du dich bei der österreichischen Datenschutzbehörde beschweren: Barichgasse 40–42, 1030 Wien, <a href="https://www.dsb.gv.at">dsb.gv.at</a>.</p>
+
+<h2 style="margin: 40px 0 10px; font-size: 20px; color: #fff; font-weight: 700">9. Änderungen</h2>
+<p style="margin: 0">Ändert sich die Seite oder ein eingesetzter Dienst, passe ich diese Erklärung an. Es gilt die Fassung, die hier steht.</p>
+</div>
+</main>
+
+<footer style="max-width: 1240px; margin: 0 auto; padding: 28px 32px 40px; border-top: 1px solid #2A2D3A; display: flex; flex-wrap: wrap; gap: 12px 28px; font-size: 14px; color: #8B92A8">
+<span>© 2026 Marijan Kelava · Breitenfurt</span>
+<a href="/impressum/" style="color: #8B92A8">Impressum</a>
+<a href="/datenschutz/" style="color: #8B92A8">Datenschutz</a>
+</footer>
+</div>
 </Layout>

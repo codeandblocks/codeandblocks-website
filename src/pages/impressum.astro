@@ -1,35 +1,48 @@
 ---
 import Layout from '../layouts/Layout.astro';
----
 
-<Layout title="Impressum — Code & Blocks" canonical="/impressum">
-  <section class="section">
-    <div class="container" style="max-width:720px;">
-      <h1 style="color:var(--color-white);font-size:2rem;margin-bottom:2rem;">Impressum</h1>
-      <p class="text-muted">
-        Angaben gemäß § 5 ECG (E-Commerce-Gesetz)
-      </p>
-      <div style="margin-top:2rem;display:flex;flex-direction:column;gap:1rem;">
-        <div>
-          <strong style="color:var(--color-white);">Inhaber</strong><br/>
-          <span class="text-muted">Marijan Kelava</span>
-        </div>
-        <div>
-          <strong style="color:var(--color-white);">Adresse</strong><br/>
-          <span class="text-muted">Österreich</span>
-        </div>
-        <div>
-          <strong style="color:var(--color-white);">E-Mail</strong><br/>
-          <a href="mailto:marijan@codeandblocks.xyz">marijan@codeandblocks.xyz</a>
-        </div>
-        <div>
-          <strong style="color:var(--color-white);">Website</strong><br/>
-          <a href="https://codeandblocks.xyz">codeandblocks.xyz</a>
-        </div>
-      </div>
-      <p class="text-muted" style="margin-top:2rem;font-size:.9rem;">
-        <em>Bitte ergänze hier deine vollständige Adresse und ggf. UID-Nummer, bevor die Seite live geht.</em>
-      </p>
-    </div>
-  </section>
+---
+<Layout title="Impressum — Code & Blocks" description="Impressum von Code & Blocks, Marijan Kelava, Breitenfurt." lang="de" canonical="/impressum/">
+<div style="font-family: Inter, system-ui, sans-serif; color: #E4E7F0; background: #0F1117; min-height: 100vh">
+<header style="max-width: 1240px; margin: 0 auto; padding: 28px 32px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: baseline; border-bottom: 1px solid #2A2D3A">
+<a href="/" style="font-weight: 800; font-size: 19px; color: #fff; text-decoration: none">Code &amp; <span style="color: #F59E0B">Blocks</span></a>
+<nav style="display: flex; gap: 28px; font-size: 15px">
+<a href="/#plugins" style="color: #E4E7F0">Plugins</a>
+<a href="/contact/" style="color: #E4E7F0">Contact</a>
+</nav>
+</header>
+
+<main style="max-width: 1240px; margin: 0 auto; padding: 72px 32px 96px">
+<p style="margin: 0 0 14px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #8B92A8">Angaben nach § 5 ECG und Offenlegung nach § 25 MedienG</p>
+<h1 style="margin: 0 0 48px; font-size: clamp(34px, 7vw, 48px); line-height: 1.1; font-weight: 800; letter-spacing: -0.03em; color: #fff">Impressum</h1>
+
+<div style="max-width: 720px; display: grid; grid-template-columns: repeat(1, minmax(0, 1fr)); gap: 0; border-top: 1px solid #2A2D3A">
+<div style="display: flex; flex-wrap: wrap; gap: 8px 32px; padding: 18px 0; border-bottom: 1px solid #2A2D3A">
+<div style="flex: 0 0 220px; font-weight: 600">Medieninhaber und Diensteanbieter</div>
+<div style="flex: 1 1 300px; line-height: 1.6">Marijan Kelava<br>Code &amp; Blocks<br>Königsbühelstraße 44/33<br>2384 Breitenfurt bei Wien, Österreich</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 32px; padding: 18px 0; border-bottom: 1px solid #2A2D3A">
+<div style="flex: 0 0 220px; font-weight: 600">E-Mail</div>
+<div style="flex: 1 1 300px"><a href="mailto:marijan@codeandblocks.xyz">marijan@codeandblocks.xyz</a></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 32px; padding: 18px 0; border-bottom: 1px solid #2A2D3A">
+<div style="flex: 0 0 220px; font-weight: 600">Tätigkeit</div>
+<div style="flex: 1 1 300px; line-height: 1.6">Entwicklung von WordPress-Plugins</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 32px; padding: 18px 0; border-bottom: 1px solid #2A2D3A">
+<div style="flex: 0 0 220px; font-weight: 600">Blattlinie</div>
+<div style="flex: 1 1 300px; line-height: 1.6">Informationen über die WordPress-Plugins von Code &amp; Blocks.</div>
+</div>
+</div>
+
+<h2 style="margin: 56px 0 12px; font-size: 20px; font-weight: 600">Links auf andere Seiten</h2>
+<p style="margin: 0; max-width: 720px; font-size: 16px; line-height: 1.65; color: #A3AAC0">Für die Inhalte verlinkter Seiten sind deren Betreiber verantwortlich. Erfahre ich von rechtswidrigen Inhalten auf einer verlinkten Seite, entferne ich den Link.</p>
+</main>
+
+<footer style="max-width: 1240px; margin: 0 auto; padding: 28px 32px 40px; border-top: 1px solid #2A2D3A; display: flex; flex-wrap: wrap; gap: 12px 28px; font-size: 14px; color: #8B92A8">
+<span>© 2026 Marijan Kelava · Breitenfurt</span>
+<a href="/impressum/" style="color: #8B92A8">Impressum</a>
+<a href="/datenschutz/" style="color: #8B92A8">Datenschutz</a>
+</footer>
+</div>
 </Layout>

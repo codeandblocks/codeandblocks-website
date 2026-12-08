@@ -1,5 +1,7 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import SiteHeader from '../components/SiteHeader.astro';
+import SiteFooter from '../components/SiteFooter.astro';
 ---
 
 <Layout
@@ -7,16 +9,19 @@ import Layout from '../layouts/Layout.astro';
   description="Message received."
   lang="en"
 >
+<div style="font-family: Inter, system-ui, sans-serif; color: #E4E7F0; background: #0F1117; min-height: 100vh">
+<SiteHeader />
   <section class="hero" style="min-height:60vh;display:flex;align-items:center;">
     <div class="container" style="text-align:center;">
-      <div style="font-size:3.5rem;margin-bottom:1.5rem;">✅</div>
-      <h1 style="color:var(--color-white);font-size:clamp(1.8rem,4vw,2.4rem);font-weight:800;margin-bottom:1rem;">
-        Message received!
+            <h1 style="color:var(--color-white);font-size:clamp(1.8rem,4vw,2.4rem);font-weight:800;margin-bottom:1rem;">
+        Got it, thanks.
       </h1>
       <p style="color:var(--color-muted);font-size:1.1rem;max-width:480px;margin:0 auto 2rem;">
-        Thanks for reaching out. I'll get back to you within 24–48 hours.
+        Thanks for reaching out. I usually reply within two days.
       </p>
       <a href="/" class="btn btn--primary btn--lg">Back to home</a>
     </div>
   </section>
+<SiteFooter />
+</div>
 </Layout>
