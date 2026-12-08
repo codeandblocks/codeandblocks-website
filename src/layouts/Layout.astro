@@ -30,6 +30,7 @@ const {
   description = 'WordPress plugins by Marijan Kelava, a vibe-dev from Breitenfurt near Vienna.',
   canonical,
   lang = 'en',
+  altHref,
 } = Astro.props;
 
 const siteUrl = 'https://codeandblocks.xyz';
@@ -44,6 +45,8 @@ const siteUrl = 'https://codeandblocks.xyz';
     <title>{title}</title>
     <meta name="description" content={description} />
     {canonical && <link rel="canonical" href={siteUrl + canonical} />}
+    {altHref && canonical && <link rel="alternate" hreflang={lang} href={siteUrl + canonical} />}
+    {altHref && <link rel="alternate" hreflang={lang === 'de' ? 'en' : 'de'} href={siteUrl + altHref} />}
     <meta property="og:type" content="website" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />

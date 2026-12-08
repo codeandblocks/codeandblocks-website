@@ -1,0 +1,27 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import SiteHeader from '../../components/SiteHeaderDe.astro';
+import SiteFooter from '../../components/SiteFooterDe.astro';
+---
+
+<Layout
+  title="Danke — Code &amp; Blocks"
+  description="Nachricht angekommen."
+  lang="de"
+>
+<div style="font-family: Inter, system-ui, sans-serif; color: #E4E7F0; background: #0F1117; min-height: 100vh">
+<SiteHeader />
+  <section class="hero" style="min-height:60vh;display:flex;align-items:center;">
+    <div class="container" style="text-align:center;">
+            <h1 style="color:var(--color-white);font-size:clamp(1.8rem,4vw,2.4rem);font-weight:800;margin-bottom:1rem;">
+        Angekommen, danke.
+      </h1>
+      <p style="color:var(--color-muted);font-size:1.1rem;max-width:480px;margin:0 auto 2rem;">
+        Danke für deine Nachricht. Ich antworte meistens innerhalb von zwei Tagen.
+      </p>
+      <a href="/de/" class="btn btn--primary btn--lg">Zur Startseite</a>
+    </div>
+  </section>
+<SiteFooter />
+</div>
+</Layout>

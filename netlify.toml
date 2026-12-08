@@ -4,8 +4,13 @@
 
 # Old pages from the previous site
 [[redirects]]
-  from   = "/de/*"
-  to     = "/"
+  from   = "/de/affiliateblocks"
+  to     = "/de/"
+  status = 301
+
+[[redirects]]
+  from   = "/de/agb"
+  to     = "/de/"
   status = 301
 
 [[redirects]]

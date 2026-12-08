@@ -1,0 +1,119 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import TermineEditor from '../../components/screens/TermineEditor.astro';
+import TermineListe from '../../components/screens/TermineListe.astro';
+---
+<Layout title="Veranstaltungen — WordPress-Plugin von Code & Blocks" description="Veranstaltungskalender für WordPress mit Einreichungen, Serienterminen, Programm und Anmeldungen." lang="de" canonical="/de/veranstaltungen/" altHref="/events/">
+<div style="font-family: Inter, system-ui, sans-serif; color: #E4E7F0; background: #0F1117; min-height: 100vh">
+
+<header style="border-bottom: 1px solid #2A2D3A">
+<div style="max-width: 1180px; margin: 0 auto; padding: 18px 32px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center">
+<a href="/de/" style="font-weight: 800; font-size: 19px; color: #fff; text-decoration: none">Code &amp; <span style="color: #F59E0B">Blocks</span></a>
+<nav style="display: flex; flex-wrap: wrap; gap: 24px; align-items: center; font-size: 15px; font-weight: 500">
+<a href="/de/" style="color: #8B92A8; text-decoration: none">Plugins</a>
+<a href="/de/#about" style="color: #8B92A8; text-decoration: none">Über mich</a>
+<a href="#get" style="color: #0F1117; background: #F59E0B; border-radius: 8px; padding: 8px 16px; font-weight: 700; text-decoration: none">Anfragen</a>
+<a href="/events/" hreflang="en" style="color: #8B92A8; text-decoration: none; border: 1px solid #2A2D3A; border-radius: 6px; padding: 4px 10px; font-size: 13px">EN</a>
+</nav>
+</div>
+</header>
+
+<section style="max-width: 1180px; margin: 0 auto; padding: 72px 24px 64px">
+<div style="max-width: 780px">
+<p style="margin: 0 0 20px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #F59E0B">WordPress-Plugin · v3.0 · läuft auf unserbreitenfurt.at</p>
+<h1 style="margin: 0; font-size: clamp(36px, 8vw, 56px); line-height: 1.05; font-weight: 800; letter-spacing: -0.03em; color: #fff">Veranstaltungen.<br><span style="color: #F59E0B">Vom Flohmarkt bis zum Festprogramm.</span></h1>
+<p style="margin: 26px 0 0; max-width: 640px; font-size: 19px; line-height: 1.6; color: #A3AAC0">Gebaut für unserbreitenfurt.at, wo der ganze Ort seine Veranstaltungen selbst einträgt. Besucher reichen ein, die Redaktion gibt frei, und der Kalender füllt sich von allein.</p>
+<div style="margin-top: 34px; display: flex; flex-wrap: wrap; gap: 14px">
+<a href="#get" style="display: inline-block; padding: 14px 26px; background: #F59E0B; color: #0F1117; border-radius: 8px; font-weight: 700; text-decoration: none">Veranstaltungen anfragen</a>
+<a href="https://buymeacoffee.com/codeandblocks" style="display: inline-block; padding: 14px 26px; border: 1px solid #2A2D3A; color: #E4E7F0; border-radius: 8px; font-weight: 600; text-decoration: none">Kaffee spendieren (29 €)</a>
+</div>
+</div>
+<div class="shots" style="margin-top: 56px; display: flex; flex-wrap: wrap; gap: 24px">
+<figure style="margin: 0; zoom: 0.84"><TermineListe /><figcaption style="margin-top: 12px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #8B92A8">Terminliste auf der Website</figcaption></figure>
+<figure style="margin: 0; zoom: 0.84"><TermineEditor /><figcaption style="margin-top: 12px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #8B92A8">Ein Serientermin im Backend</figcaption></figure>
+</div>
+</section>
+
+<section style="border-top: 1px solid #2A2D3A">
+<div style="max-width: 1180px; margin: 0 auto; padding: 72px 24px">
+<h2 style="margin: 0 0 36px; font-size: clamp(26px, 5.5vw, 36px); font-weight: 800; letter-spacing: -0.02em; color: #fff">Was es kann</h2>
+<p class="swipe-hint" style="display: none; margin: -20px 0 16px; font-size: 13px; color: #8B92A8">Wischen für mehr →</p>
+<div class="swipe" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px">
+<div style="background: #1A1D27; border: 1px solid #2A2D3A; border-radius: 16px; padding: 26px">
+<h3 style="margin: 0 0 10px; font-size: 19px; color: #fff">Besucher tragen selbst ein</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #A3AAC0">Ein Formular auf deiner Seite. Bestätigung per Mail, dann gibt die Redaktion frei oder lehnt mit Begründung ab. Einreicher behalten einen Bearbeiten-Link und können absagen, aber nie löschen.</p>
+</div>
+<div style="background: #1A1D27; border: 1px solid #2A2D3A; border-radius: 16px; padding: 26px">
+<h3 style="margin: 0 0 10px; font-size: 19px; color: #fff">Serientermine</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #A3AAC0">Wöchentlich oder alle 2–4 Wochen, monatlich am 15. oder am letzten Sonntag, vierteljährlich, jährlich. Die Serie einmal freigeben, einzelne Termine ändern oder absagen.</p>
+</div>
+<div style="background: #1A1D27; border: 1px solid #2A2D3A; border-radius: 16px; padding: 26px">
+<h3 style="margin: 0 0 10px; font-size: 19px; color: #fff">Tagesplan und Programm</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #A3AAC0">Mehrtägige Veranstaltungen mit unterschiedlichen Uhrzeiten pro Tag. Ein Programm mit Uhrzeiten, angezeigt als Zeitleiste. Jeder Tag wird ein eigener Eintrag in der Kalenderdatei.</p>
+</div>
+<div style="background: #1A1D27; border: 1px solid #2A2D3A; border-radius: 16px; padding: 26px">
+<h3 style="margin: 0 0 10px; font-size: 19px; color: #fff">Anmeldungen</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #A3AAC0">Plätze, Warteliste, Anmeldeschluss, Erinnerung am Vortag. Doppelte Bestätigung, keine IP-Adressen, gelöscht nach der Veranstaltung. Veranstalter bekommen die Liste als CSV.</p>
+</div>
+<div style="background: #1A1D27; border: 1px solid #2A2D3A; border-radius: 16px; padding: 26px">
+<h3 style="margin: 0 0 10px; font-size: 19px; color: #fff">Veranstalter und Orte</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #A3AAC0">Profilseiten für Veranstalter mit kommenden und vergangenen Terminen. Orte mit Adresse und Kartenlink, einmal eingetippt.</p>
+</div>
+<div style="background: #1A1D27; border: 1px solid #2A2D3A; border-radius: 16px; padding: 26px">
+<h3 style="margin: 0 0 10px; font-size: 19px; color: #fff">Eine Detailseite zum Teilen</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #A3AAC0">Großes Titelbild, „Heute“, „Morgen“, „in 3 Tagen“, Teilen-Button, Karte nach Klick, Kalender-Abo und schema.org für Google.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section style="border-top: 1px solid #2A2D3A">
+<div style="max-width: 1180px; margin: 0 auto; padding: 72px 24px">
+<h2 style="margin: 0 0 12px; font-size: clamp(26px, 5.5vw, 36px); font-weight: 800; letter-spacing: -0.02em; color: #fff">Gemeinsam besser</h2>
+<p style="margin: 0 0 32px; font-size: 17px; color: #A3AAC0">Jedes Plugin läuft für sich. Installierst du mehrere, reden sie miteinander.</p>
+<p class="swipe-hint" style="display: none; margin: -20px 0 16px; font-size: 13px; color: #8B92A8">Wischen für mehr →</p>
+<div class="swipe" style="display: flex; flex-wrap: wrap; gap: 18px">
+<a href="/de/link-in-bio/" style="flex: 1 1 300px; min-width: 0; display: block; padding: 24px; border: 1px solid #F59E0B; border-radius: 16px; text-decoration: none; color: inherit">
+<span style="display: block; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #F59E0B">Veranstaltungen → Link in Bio</span>
+<span style="display: block; margin-top: 10px; font-size: 15px; line-height: 1.6; color: #E4E7F0">Deine nächsten Termine erscheinen als eigener Block auf der Link-Seite, nach Tagen gruppiert.</span>
+</a>
+<a href="/de/veranstaltungen/" style="flex: 1 1 300px; min-width: 0; display: block; padding: 24px; border: 1px solid #F59E0B; border-radius: 16px; text-decoration: none; color: inherit">
+<span style="display: block; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #F59E0B">Teilen-Bilder inklusive</span>
+<span style="display: block; margin-top: 10px; font-size: 15px; line-height: 1.6; color: #E4E7F0">Jede Veranstaltung bekommt ein Vorschaubild in 1200 × 630, zugeschnitten um ihren Mittelpunkt.</span>
+</a>
+</div>
+</div>
+</section>
+
+<section style="border-top: 1px solid #2A2D3A">
+<div style="max-width: 1180px; margin: 0 auto; padding: 72px 24px; display: flex; flex-wrap: wrap; gap: 32px 72px">
+<h2 style="flex: 0 1 300px; margin: 0; font-size: clamp(26px, 5.5vw, 36px); line-height: 1.15; font-weight: 800; letter-spacing: -0.02em; color: #fff">Und die Kleinigkeiten</h2>
+<ul style="flex: 1 1 520px; min-width: 0; margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; border-top: 1px solid #2A2D3A">
+<li style="padding: 14px 0; border-bottom: 1px solid #2A2D3A; font-size: 15px; line-height: 1.6; color: #A3AAC0"><strong style="color: #fff">Überall, wo du baust.</strong> Gutenberg-Block, Shortcodes und Elementor-Widget, als Kacheln, Liste oder hervorgehoben.</li>
+<li style="padding: 14px 0; border-bottom: 1px solid #2A2D3A; font-size: 15px; line-height: 1.6; color: #A3AAC0"><strong style="color: #fff">Überschneidungen.</strong> Das Formular zeigt, was an dem Tag schon los ist, mit Hinweis bei gleichem Ort.</li>
+<li style="padding: 14px 0; border-bottom: 1px solid #2A2D3A; font-size: 15px; line-height: 1.6; color: #A3AAC0"><strong style="color: #fff">Fürs nächste Jahr kopieren.</strong> Ein Klick, Datum verschoben, alles andere bleibt.</li>
+<li style="padding: 14px 0; border-bottom: 1px solid #2A2D3A; font-size: 15px; line-height: 1.6; color: #A3AAC0"><strong style="color: #fff">Schnell.</strong> Eigene Termin-Tabelle, Cache, gezieltes Leeren bei Cloudflare. Abfragen aus eigenem Code mit <span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #E4E7F0">bfev_query()</span>.</li>
+<li style="padding: 14px 0; border-bottom: 1px solid #2A2D3A; font-size: 15px; line-height: 1.6; color: #A3AAC0"><strong style="color: #fff">Hell oder dunkel,</strong> passend zu deinem Theme.</li>
+</ul>
+</div>
+</section>
+
+<section id="get" style="background: #F59E0B; color: #0F1117">
+<div style="max-width: 1180px; margin: 0 auto; padding: 72px 32px; display: flex; flex-wrap: wrap; gap: 28px 56px; align-items: center; justify-content: space-between">
+<div style="max-width: 620px">
+<h2 style="margin: 0; font-size: clamp(28px, 6vw, 40px); font-weight: 800; letter-spacing: -0.02em">So bekommst du es</h2>
+<p style="margin: 12px 0 0; font-size: 18px; line-height: 1.55">Kein Shop, keine Lizenzschlüssel. Schreib mir, worauf deine Seite läuft, und ich schicke dir das Plugin. Spart es dir Zeit, freue ich mich über einmalig 29 € auf Buy Me a Coffee. Das Plugin ist dasselbe, mit oder ohne.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 14px">
+<a href="mailto:marijan@codeandblocks.xyz?subject=Events" style="display: inline-block; padding: 14px 26px; background: #0F1117; color: #fff; border-radius: 8px; font-weight: 700; text-decoration: none">Veranstaltungen anfragen</a>
+<a href="https://buymeacoffee.com/codeandblocks" style="display: inline-block; padding: 14px 26px; border: 2px solid #0F1117; color: #0F1117; border-radius: 8px; font-weight: 700; text-decoration: none">Kaffee spendieren</a>
+</div>
+</div>
+</section>
+
+<footer style="max-width: 1180px; margin: 0 auto; padding: 32px; display: flex; flex-wrap: wrap; gap: 12px 24px; justify-content: space-between; font-size: 14px; color: #8B92A8">
+<a href="/de/" style="color: #8B92A8">← Alle Plugins</a>
+<span style="display: flex; gap: 20px"><a href="/de/kontakt/" style="color: #8B92A8">Kontaktformular</a><a href="/impressum/" style="color: #8B92A8">Impressum</a><a href="/datenschutz/" style="color: #8B92A8">Datenschutz</a></span>
+</footer>
+</div>
+</Layout>

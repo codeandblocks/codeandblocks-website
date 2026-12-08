@@ -1,0 +1,119 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import SiteHeader from '../../components/SiteHeaderDe.astro';
+import SiteFooter from '../../components/SiteFooterDe.astro';
+---
+
+<Layout
+  title="Kontakt — Code &amp; Blocks"
+  description="Schreib Marijan Kelava: Plugin-Anfragen, Fehler oder Ideen."
+  canonical="/de/kontakt/"
+  altHref="/contact/"
+  lang="de"
+>
+<div style="font-family: Inter, system-ui, sans-serif; color: #E4E7F0; background: #0F1117; min-height: 100vh">
+<SiteHeader />
+  <section class="section">
+    <div class="container" style="max-width:640px;">
+      <div class="section-heading" style="text-align:left;margin-bottom:2rem;">
+        <span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #F59E0B">Kontakt</span>
+        <h1 style="color:var(--color-white);font-size:clamp(1.8rem,4vw,2.4rem);font-weight:800;margin:.75rem 0 1rem;">
+          Schreib mir
+        </h1>
+        <p style="color:var(--color-muted);font-size:1.05rem;">
+          Du willst eins der Plugins, hast einen Fehler gefunden oder eine Idee?
+          Ich antworte meistens innerhalb von zwei Tagen.
+        </p>
+      </div>
+
+      <form
+        name="contact"
+        method="POST"
+        action="/de/danke/"
+        netlify
+        netlify-honeypot="bot-field"
+        class="contact-form"
+      >
+        <input type="hidden" name="form-name" value="contact" />
+        <!-- Honeypot: hidden from humans, bots fill it → submission silently discarded -->
+        <p class="honeypot-field" aria-hidden="true">
+          <label>Bitte leer lassen: <input name="bot-field" tabindex="-1" autocomplete="off" /></label>
+        </p>
+
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required placeholder="Dein Name" />
+        </div>
+
+        <div class="form-group">
+          <label for="email">E-Mail</label>
+          <input type="email" id="email" name="email" required placeholder="du@beispiel.at" />
+        </div>
+
+        <div class="form-group">
+          <label for="subject">Betreff</label>
+          <select id="subject" name="subject">
+            <option value="link-in-bio">Link in Bio</option>
+            <option value="events">Veranstaltungen</option>
+            <option value="social-cards">Social Cards</option>
+            <option value="idea">Eine Idee für ein Plugin</option>
+            <option value="other">Etwas anderes</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Nachricht</label>
+          <textarea id="message" name="message" required rows="6" placeholder="Welches Plugin, und worauf läuft deine Seite?"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn--primary btn--lg" style="width:100%;justify-content:center;">
+          Nachricht senden
+        </button>
+      </form>
+    </div>
+  </section>
+<SiteFooter />
+</div>
+</Layout>
+
+<style>
+  .contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+  }
+  .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+  }
+  label {
+    font-size: .9rem;
+    font-weight: 600;
+    color: var(--color-text);
+  }
+  input, select, textarea {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    color: var(--color-text);
+    font-family: var(--font);
+    font-size: 1rem;
+    padding: .75rem 1rem;
+    width: 100%;
+    transition: border-color .2s;
+    outline: none;
+  }
+  input::placeholder, textarea::placeholder { color: var(--color-muted); }
+  input:focus, select:focus, textarea:focus { border-color: var(--color-accent); }
+  select { appearance: none; cursor: pointer; }
+  textarea { resize: vertical; min-height: 140px; }
+  .honeypot-field {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    opacity: 0;
+    pointer-events: none;
+  }
+</style>
